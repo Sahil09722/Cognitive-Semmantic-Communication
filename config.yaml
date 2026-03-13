@@ -1,0 +1,19 @@
+embedding:
+  model: ComplEx
+  dimension: 100
+  epochs: 100
+  learning_rate: 0.0004
+channel:
+  type: BSC
+  error_probability: 0.03
+  snr: 10.0
+generator:
+  model: t5-base
+  max_length: 64
+dataset:
+  kg_dir: data/yago3-10
+  text_dir: data/webnlg
+  train_file: train.txt
+  valid_file: valid.txt
+  test_file: test.txt
+

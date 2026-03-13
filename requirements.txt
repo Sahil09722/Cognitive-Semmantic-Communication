@@ -1,0 +1,12 @@
+﻿torch
+transformers
+spacy
+pykeen
+networkx
+numpy
+scikit-learn
+sentence-transformers
+matplotlib
+commpy
+PyYAML
+tqdm
